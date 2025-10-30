@@ -1,0 +1,40 @@
+name: recipe_now
+description: Una app de recetario digital.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Requiere Dart 3 o superior
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Iconos de Cupertino
+  cupertino_icons: ^1.0.2
+  
+  # Para hacer llamadas a la API
+  http: ^1.2.1
+  
+  # Para gestión de estado (mencionado en mejoras)
+  provider: ^6.1.2
+  
+  # Para guardar favoritos localmente
+  shared_preferences: ^2.2.3
+  
+  # Para mostrar imágenes de red con caché (mencionado en mejoras)
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # assets:
+  #   - images/a_dot_burr.jpeg
+
